@@ -1,25 +1,33 @@
-💫 About Me:
-🔭 I'm a passionate AI/ML Engineer
-🎓 Currently pursuing B-Tech in Artificial Intelligence and Data Science at VPKBIET Baramati
-🌱 Exploring the world of Artificial Intelligence and Machine Learning
-👯 I'm always excited to collaborate on innovative projects
-💬 Ask me about AI, ML, Python, C/C++ and technology
-🏏 Fun fact: I love to Watch Cricket!
+<h1 align="center">Hi 👋, I'm Pruthviraj Deshmukh</h1>
+<h3 align="center">A passionate AI/ML Engineer</h3>
 
-🌐 Socials:
+- 🌱 I'm currently pursuing a **B-Tech in Artificial Intelligence and Data Science** at **VPKBIET Barmati**  
+- 🔗 Connect with me on [LinkedIn](linkedin.com/in/pruthvirajdesh2411/)  
+- 📫 Reach me at: **pruthvirajdesh24@gmail.com**  
+- ⚡ Fun fact: **I love to Watch Cricket**  
 
-![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white) ![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)
+---
 
-💻 Tech Stack:
-!C !C++ !Python !Firebase !Vercel !MongoDB !MySQL !Docker
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](linkedin.com/in/pruthvirajdesh2411/) 
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pruthvirajdesh24@gmail.com)  
 
-📊 GitHub Stats:
-!<br/> !<br/> !
+---
 
-✍️ Random Dev Quote
+# 💻 Tech Stack:
 
-!
+![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) 
 
-![](https://visitcount.itsvg.in/api?id=YOUR_GITHUB_USERNAME&icon=0&color=0)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) 
+
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
+
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) 
+
+--- give below
