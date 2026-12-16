@@ -4,7 +4,7 @@
 - 🌱 I'm currently pursuing a **B-Tech in Artificial Intelligence and Data Science** at **VPKBIET Barmati**  
 - 🔗 Connect with me on [LinkedIn](linkedin.com/in/pruthvirajdesh2411/)  
 - 📫 Reach me at: **pruthvirajdesh24@gmail.com**  
-- ⚡ Fun fact: **I love to watch movies**  
+- ⚡ Fun fact: **I love to Watch Cricket**  
 
 ---
 
